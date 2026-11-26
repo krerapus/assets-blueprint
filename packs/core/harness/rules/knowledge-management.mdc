@@ -1,0 +1,70 @@
+---
+description: Project knowledge management — discover/assess before acting, suggest-first onboarding, balanced doc-impact after changes, review before accepting knowledge updates.
+alwaysApply: true
+---
+
+# Project Knowledge Management Policy
+
+Runtime-neutral contract for all Blueprint profiles. Consumer **project repository** owns Project Knowledge. Harness **memory files** own execution continuity only. No new profile or install depth.
+
+## Categories
+
+| Category | Owns | Examples |
+|---|---|---|
+| **Project Knowledge** | Consumer repo (SoT) | `ARCHITECTURE.md`, ADRs, proposals, contracts, specs, project `docs/` |
+| **Agent Memory** | Harness memory | `PLANNING.md`, `DECISIONS.md`, `RUN_LOG.md`, `HOTCACHE.md`, `LEARNING.md`, `ANTI-PATTERNS.md` |
+| **Temporary Context** | Current session | Unverified notes, intermediate reasoning |
+
+Do **not** copy architecture, ADRs, API specs, or business rules into memory. **Reference** canonical project docs instead.
+
+## Responsibilities
+
+1. **Discovery** — Before meaningful implementation, inspect relevant Project Knowledge (and project instructions). Prefer targeted reads.
+2. **Assessment** — On first meaningful project use (or when asked), evaluate existing documentation structure and semantic compatibility. Suggest improvements; do not require reformat approval to continue work.
+3. **Classification** — Lasting facts → Project Knowledge; task progress → Agent Memory; unverified notes → temporary.
+4. **Creation** — New docs only when justified; prefer updating an existing document; respect the project's layout (no mandatory global tree).
+5. **Update (balanced)** — After meaningful technical changes, run a **documentation-impact check**. Update only when documented behavior, architecture, contracts, decisions, or operational procedures changed. Routine edits need no doc update — say so briefly.
+6. **Review** — Draft/propose knowledge changes with a clear summary and diff. Important updates stay **proposed** until a human accepts them. Do not silently rewrite approved architectural decisions. Preserve decision history.
+7. **Consistency** — Flag conflicting or outdated Project Knowledge; do not silently “fix” contradictions without review.
+
+## Existing convention first
+
+Blueprint defines principles, not a mandatory project doc layout.
+
+- Respect usable existing conventions; judge **semantic** compatibility, not exact filenames.
+- Different formatting alone is not incorrect and does not force migration.
+- Suggest migration only with meaningful benefit and evidence; preserve history and references.
+
+## Onboarding (Suggest First)
+
+When the project has **not** been assessed (or the user asks to reassess):
+
+1. Discover existing docs and conventions (`discover-knowledge`).
+2. Assess compatibility (`assess-knowledge`).
+3. Present a short assessment; suggest improvements when appropriate.
+4. Ask Accept / Reject / Defer only for suggested changes — **never** block normal work on formatting alone.
+5. Record outcome in Agent Memory as a short pointer (e.g. HOTCACHE): `knowledge_assessment: keep|accepted_pending_review|rejected|deferred` + date. Do not re-pitch the same rejected/deferred suggestion unless the user asks or the project changed materially.
+
+## Status separation
+
+Report **implementation status** and **documentation status** separately:
+
+- Implementation complete ≠ documentation accepted  
+- Documentation: `none needed` | `drafted` | `awaiting review` | `accepted`
+
+## Skills
+
+- `discover-knowledge` — find and summarize SoT docs  
+- `assess-knowledge` — evaluate conventions; Suggest First / Keep Existing  
+- `update-knowledge` — draft create/update after impact  
+- `review-knowledge` — verify proposed knowledge changes  
+- `manage-knowledge` — onboarding + lifecycle orchestration  
+
+## Exclusions
+
+- No Obsidian/external KM dependency  
+- No new Blueprint profile or install depth for this policy  
+- Does not replace project-specific Proposal/ADR conventions  
+- Does not auto-reformat or require universal directory structure  
+
+<!-- managed-by: shared-agent-blueprints -->

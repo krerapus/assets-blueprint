@@ -33,6 +33,7 @@ harness:
   rules:
     - safety-rules.mdc
     - task-execution.mdc
+    - knowledge-management.mdc
   skills:
     - context-recall
     - task-execution
@@ -58,6 +59,11 @@ harness:
     - teach-topic
     - do
     - grill-me
+    - discover-knowledge
+    - assess-knowledge
+    - update-knowledge
+    - review-knowledge
+    - manage-knowledge
 
 agents:
   entrypoint: AGENTS.md
@@ -89,6 +95,7 @@ templates:
   - memory/anti-patterns.md
   - memory/learning.md
   - prd.md
+  - prop.md
   - adr.md
   - review-checklist.md
 

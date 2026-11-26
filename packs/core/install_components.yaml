@@ -1,0 +1,21 @@
+# Custom install depth — component metadata (Blueprint CLI reads this).
+# See agent-harness-blueprint/docs/install-depths.md
+schema_version: 1
+
+components:
+  standard:
+    description: "Always-on rules and constraints (rules/)"
+    requires: []
+    recommends: []
+  skill:
+    description: "Reusable SKILL.md procedures (skills/)"
+    requires: [standard]
+    recommends: [memory]
+  workflow:
+    description: "Command playbooks that drive multi-step work (commands/)"
+    requires: [standard]
+    recommends: [skill, memory]
+  memory:
+    description: "Root memory templates if absent (PLANNING, DECISIONS, …)"
+    requires: []
+    recommends: [workflow]

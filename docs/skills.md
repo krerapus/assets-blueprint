@@ -24,6 +24,11 @@ After `blueprint install`, skills project to `.cursor/skills/`, `.claude/skills/
 | 🟦 `skill-creator` | Author new skills (triggers, assets, eval loops) | Authoring infra, not coding policy |
 | 🟦 `do` | User-facing `/do` outcome entry → Loop Engineering (discover → confirm → decide → execute → gate) | Opt-in (`disable-model-invocation`). Companions under skill folder. Doc: [loop-engineering.md](loop-engineering.md) |
 | 🟦 `grill-me` | Minimum-question requirement discovery → Requirement Contract in `PLANNING.md` | Used by `/do`; opt-in |
+| 🟦 `discover-knowledge` | Targeted Project Knowledge discovery before meaningful work | Policy: `knowledge-management` rule |
+| 🟦 `assess-knowledge` | Assess conventions; Suggest First onboarding | Keep Existing / Accept·Reject·Defer; never blocks work |
+| 🟦 `update-knowledge` | Draft doc create/update after impact check; awaiting review | Prefer update over duplicate |
+| 🟦 `review-knowledge` | Review proposed knowledge diffs before acceptance | Separates impl vs docs status |
+| 🟦 `manage-knowledge` | Full knowledge lifecycle orchestration | Companion: `lifecycle.md`. Doc: [knowledge-management.md](knowledge-management.md) |
 
 ## Wave 1 (mattpocock/skills, MIT)
 

@@ -11,6 +11,7 @@ includes:
     rules:
       - safety-rules.mdc
       - task-execution.mdc
+      - knowledge-management.mdc
     skills:
       - context-recall
       - task-execution
@@ -25,6 +26,11 @@ includes:
       - ponytail-help
       - generate-test-cases
       - update-api-docs
+      - discover-knowledge
+      - assess-knowledge
+      - update-knowledge
+      - review-knowledge
+      - manage-knowledge
   prompts:
     commands:
       - start.md

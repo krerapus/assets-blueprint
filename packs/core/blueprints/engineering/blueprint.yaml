@@ -15,6 +15,7 @@ includes:
     reviews:
       - code-review.md
   templates:
+    - prop.md
     - adr.md
     - review-checklist.md
 
