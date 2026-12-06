@@ -1,0 +1,17 @@
+name: research
+# Tracks pack semver via packs/<name>/pack.yaml — do not hardcode a semver here.
+extends: default
+description: Research System vault — default harness plus research vault seed (research skills land in M1).
+
+# Root vault tree projected into TARGET_DIR (not under .cursor/.claude/.agents).
+seed: seed
+
+# No research-domain includes yet — avoid empty placeholder skills (M1).
+# Harness baselines come from extends: default.
+
+variables:
+  forge: null
+  default_branch: main
+  integration_branch: main
+  test_command: null
+  branch_prefix: "research/"

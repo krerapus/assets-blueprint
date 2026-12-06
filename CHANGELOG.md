@@ -11,6 +11,7 @@ Pack versions are tracked per pack in `catalog.yaml` / `packs/*/pack.yaml`. This
 
 ### Added
 
+- Core **1.5.7**: profile **`research`** (`blueprints/research/`) with vault **seed** tree (`_config/`, `raw/`, `sources/`, indexes, templates); research-domain skills deferred to M1
 - Core **1.5.6**: `assess-knowledge` skill; policy onboarding (Suggest First / Accept·Reject·Defer); knowledge assessment dimensions; lifecycle onboarding diagram
 - Core **1.5.5**: Project Knowledge Management — rule `knowledge-management.mdc`; skills `discover-knowledge`, `update-knowledge`, `review-knowledge`, `manage-knowledge`; doc `docs/knowledge-management.md`; templates `prop.md` + refreshed `adr.md`
 - Core **1.5.4**: managed gitignore ignores `.agent-blueprint.yaml` (install state stays local)
