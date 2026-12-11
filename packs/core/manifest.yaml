@@ -35,6 +35,7 @@ harness:
     - review.md
     - commit.md
     - do.md
+    - init-project.md
   rules:
     - safety-rules.mdc
     - task-execution.mdc
@@ -64,6 +65,7 @@ harness:
     - teach-topic
     - do
     - grill-me
+    - init-project
     - discover-knowledge
     - assess-knowledge
     - update-knowledge
