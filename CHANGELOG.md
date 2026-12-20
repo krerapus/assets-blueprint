@@ -11,6 +11,20 @@ Pack versions are tracked per pack in `catalog.yaml` / `packs/*/pack.yaml`. This
 
 ### Added
 
+### Changed
+
+### Fixed
+
+## [1.5.7] - 2026-12-20
+
+### Highlights
+
+- `/init-project` before-work prep (`ARCHITECTURE.md`, then `CREDENTIALS.md`)
+- Profile `research` with vault seed tree
+- Project Knowledge Management skills and policy
+
+### Added
+
 - `/init-project`: before other work, write `ARCHITECTURE.md` then a concise `CREDENTIALS.md` (assessment only; no secret values)
 - Core **1.5.7**: profile **`research`** (`blueprints/research/`) with vault **seed** tree (`_config/`, `raw/`, `sources/`, indexes, templates); research-domain skills deferred to M1
 - Core **1.5.6**: `assess-knowledge` skill; policy onboarding (Suggest First / Accept·Reject·Defer); knowledge assessment dimensions; lifecycle onboarding diagram
@@ -46,5 +60,6 @@ Pack versions are tracked per pack in `catalog.yaml` / `packs/*/pack.yaml`. This
 - Drop redundant `packs/core/VERSION`; pack semver SoT is `pack.yaml` (keep `catalog.yaml` in sync for publish)
 - Clearer Assets Pre-release/Release confirm errors when CLI vs pack version is confused
 
-[Unreleased]: https://github.com/krerapus/assets-blueprint/compare/core-v1.5.2...HEAD
+[Unreleased]: https://github.com/krerapus/assets-blueprint/compare/core-v1.5.7...HEAD
+[1.5.7]: https://github.com/krerapus/assets-blueprint/releases/tag/core-v1.5.7
 [1.5.2]: https://github.com/krerapus/assets-blueprint/releases/tag/core-v1.5.2
