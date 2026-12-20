@@ -1,27 +1,40 @@
-# Architecture Decision Record (ADR)
+---
+status: accepted | proposed | superseded
+date: 2006-01-02
+---
 
-## Title
-
-## Status
-
-Proposed | Accepted | Deprecated | Superseded
+# ADR: Short, clear title
 
 ## Context
 
-What forces and constraints motivated this decision?
+Briefly describe the problem and relevant background so a newcomer understands the situation.
+
+## Decision Drivers
+
+List the key goals/constraints that guide the choice (e.g., security, cost, latency).
+
+1. 
+1. 
 
 ## Decision
 
-What will we do?
+State the chosen option clearly.
+
+## Rationale
+
+Explain why this option was selected over the alternatives.
 
 ## Consequences
 
 ### Positive
-- 
 
-### Negative / tradeoffs
-- 
+- Expected a good outcome
 
-## Alternatives considered
+### Negative
 
-1. 
+- Expected a bad outcome
+
+## References
+
+- Jira ticket URL (Optional)
+- Prior ADRs (Optional)

@@ -21,6 +21,11 @@ blueprints:
     extends: default
     description: Product discovery — planning + PRD/ADR templates.
 
+  - name: research
+    path: blueprints/research
+    extends: default
+    description: Research System vault seed + default harness (research skills in M1).
+
 harness:
   entrypoint: HARNESS.md
   # Consumer state CLI version is written from the CLI package ./VERSION at install/update.
@@ -30,9 +35,11 @@ harness:
     - review.md
     - commit.md
     - do.md
+    - init-project.md
   rules:
     - safety-rules.mdc
     - task-execution.mdc
+    - knowledge-management.mdc
   skills:
     - context-recall
     - task-execution
@@ -58,6 +65,12 @@ harness:
     - teach-topic
     - do
     - grill-me
+    - init-project
+    - discover-knowledge
+    - assess-knowledge
+    - update-knowledge
+    - review-knowledge
+    - manage-knowledge
 
 agents:
   entrypoint: AGENTS.md
@@ -89,6 +102,7 @@ templates:
   - memory/anti-patterns.md
   - memory/learning.md
   - prd.md
+  - prop.md
   - adr.md
   - review-checklist.md
 

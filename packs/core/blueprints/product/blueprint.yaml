@@ -6,6 +6,7 @@ description: Product discovery profile — planning harness plus PRD/ADR templat
 includes:
   templates:
     - prd.md
+    - prop.md
     - adr.md
     - review-checklist.md
   prompts:

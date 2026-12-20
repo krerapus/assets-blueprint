@@ -1,6 +1,6 @@
 schema_version: 1
 name: core
-version: 1.5.3
+version: 1.5.7
 cli_compat: ">=1.4.0 <2.0.0"
 description: Core harness — commands, rules, skills, templates, blueprint profiles.
 contents:
@@ -9,6 +9,7 @@ contents:
   - blueprints/
   - manifest.yaml
   - pack.yaml
+  - install_components.yaml
 provides:
   harness: true
   templates: true
